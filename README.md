@@ -1,4 +1,1 @@
-name = "Name: Nnoko"
-print(name)
-discription = "I am currently a student taking a python class, open to connecting and learn others."
-print(discription)
+"My name is Nnoko, I am currently a student taking a python class. This README file is a class exercise. I am open to connect and learn with others."
